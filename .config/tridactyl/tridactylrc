@@ -12,6 +12,12 @@ set newtab about:blank
 " Use vim in tmux for editor.
 set editorcmd terminal -e tmux -u new vim -S /home/andrew/.vim/tridactyl.vim
 
+" Command-line mode (ex mode)
+bind --mode=ex <C-m> ex.accept_line
+bind --mode=ex <C-j> ex.next_completion
+bind --mode=ex <C-k> ex.prev_completion
+bind --mode=ex <C-c> ex.hide_and_clear
+
 " Ctrl-F should use the browser's native 'find' functionality.
 unbind <C-f>
 
@@ -21,6 +27,7 @@ bind / fillcmdline find
 bind ? fillcmdline find -?
 bind n findnext 1
 bind N findnext -1
+bind <C-c> nohlsearch
 
 " toggle tabs
 bind g; tab #
@@ -30,9 +37,6 @@ autocmd TabEnter .* unfocus
 " useful to exit insert mode, if websites steal focus (e.g. directly enter insert mode by focussing on textbox)
 bind --mode=insert <C-c> composite unfocus; mode normal
 bind --mode=hint <C-c> hint.reset
-
-" Remove search highlighting.
-bind ,<Space> nohlsearch
 
 " Smooth scrolling, yes please. This is still a bit janky in Tridactyl.
 set smoothscroll true
