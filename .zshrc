@@ -313,8 +313,8 @@ zi light @mattmc3/zman
 zi ice wait'0b' lucid blockf nocompile sbin'zsh-bench'
 zi light @romkatv/zsh-bench
 
-# zi wait'0b' lucid as'command' pick'zsh-bench' for \
-#   @romkatv/zsh-bench
+zi ice wait'0b' lucid nocompile pick'/dev/null' sbin'keepassxc-fzf' atinit'export KPDB="$KEEPASSDB"'
+zi light @creusvictor/keepassxc-fzf
 
 # TODO: migrate to https://mise.jdx.dev/
 # or use this maintained fork

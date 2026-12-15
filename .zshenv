@@ -60,4 +60,6 @@ fi
 export VOLTA_HOME=$HOME/.volta
 export PATH=$VOLTA_HOME/bin:$PATH
 
+export KEEPASSDB="$HOME/.local/share/keepassxc/passwords.kdbx"
+
 # vim: ft=zsh sw=2 ts=2 et
