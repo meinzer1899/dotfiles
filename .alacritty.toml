@@ -129,3 +129,12 @@ y = 0
 
 [mouse]# If this is `true`, the cursor is temporarily hidden when typing.
 hide_when_typing = true
+
+[keyboard]
+bindings = [
+  { key = "Equals", mods = "Control", action = "None" },
+  { key = "Plus", mods = "Control", action = "None" },
+  { key = "NumpadAdd", mods = "Control", action = "None" },
+  { key = "Minus", mods = "Control", action = "None" },
+  { key = "NumpadSubtract", mods = "Control", action = "None" },
+]
