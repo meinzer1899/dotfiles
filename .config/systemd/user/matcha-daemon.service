@@ -1,0 +1,13 @@
+# systemctl --user enable matcha-daemon
+# systemctl --user start matcha-daemon
+[Unit]
+Description=Matcha Email Daemon
+After=network-online.target
+
+[Service]
+ExecStart=/usr/bin/matcha daemon run
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target
