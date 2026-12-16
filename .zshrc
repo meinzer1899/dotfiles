@@ -122,7 +122,7 @@ zi wait lucid from'gh-r' for \
   mv'fd* fd' sbin'**/fd(.exe|) fd' \
   @sharkdp/fd
 
-zi wait lucid from'gh' for \
+zi wait'0b' lucid from'gh' for \
   atclone'export NUMBAT_SYSTEM_MODULE_PATH=$ZI[PLUGINS_DIR]/sharkdp---numbat/numbat/modules; \
     cargo install -f --path numbat-cli; \
   ' \
@@ -149,9 +149,8 @@ zi wait lucid from'gh' for \
   sbin'target/release/eza eza' \
   @eza-community/eza
 
-zi wait lucid for \
-  has'eza' atinit'AUTOCD=1' \
-  @z-shell/zsh-eza
+zi ice has'eza' atinit'zstyle ':zsh-eza:config' autocd yes'
+zi light z-shell/zsh-eza
 
 # # speed improvement: disable default maps and bindkey manually
 # zi wait lucid for \
