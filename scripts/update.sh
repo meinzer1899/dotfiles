@@ -26,14 +26,6 @@ fi
 # cargo install cargo-update is needed
 # cargo install-update -a
 
-# gets updated via zi
-# pip (https://www.mankier.com/1/pip#Commands)
-# TODO: replace pip with uv
-# https://github.com/osprey-oss/migrate-to-uv
-export PIP_REQUIRE_VIRTUALENV=false && python3 -m pip install --upgrade pip
-#has to be pre (https://github.com/iamcco/coc-diagnostic/issues/62#issuecomment-735660297)
-export PIP_REQUIRE_VIRTUALENV=false && python3 -m pip install git+https://github.com/Vimjas/vint.git
-
 # vim
 # vim +PlugUpdate +CocUpdateSync +PlugClean! +qall
 

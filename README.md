@@ -94,18 +94,6 @@ these are enabled.
 1. Install stow, run `cd dotfiles && stow .`
 1. Install tmux
 
-## pip
-
-* difference `python pip install` vs `python -m pip install` https://stackoverflow.com/questions/25749621/whats-the-difference-between-pip-install-and-python-m-pip-install
-* https://thelinuxcode.com/python-requirements-txt-file/
-
-```bash
-apt install python3.XX-venv # (e.g. 10)
-```
-
-Don't upgrade system to use other python version than that available in apt. Can cause other commands
-(e.g. apt-get) to break.
-
 ## clipboard
 
 ```bash
@@ -683,6 +671,13 @@ https://sourceware.org/gdb/current/onlinedocs/gdb.html/index.html
 CC="clang" CXX="clang++" LDFLAGS="{LDFLAGS} -fuse-ld=mold" cmake ...
 ```
 
+## pip, python, uv
+
+# https://pydevtools.com/handbook/how-to/how-to-require-a-virtual-for-installing-packages/
+* difference `python pip install` vs `python -m pip install` https://stackoverflow.com/questions/25749621/whats-the-difference-between-pip-install-and-python-m-pip-install
+* https://thelinuxcode.com/python-requirements-txt-file/
+
+
 ## neovim nvim
 
 [Most Beautiful Typing practice plugin for Neovim with dashboard](https://github.com/nvzone/typr)
@@ -766,8 +761,9 @@ with
 * https://martinfowler.com/tags/API%20design.html
 * https://deviq.com/principles/
 
-### collaboration, code review, pull request, presentation, CI, continuous integration
+### collaboration, code review, pull request, presentation, CI, continuous integration, CICD
 
+* [Static analysis for GitHub Actions (and more)](https://github.com/zizmorcore/zizmor)
 * [📝 Today I Learned](https://github.com/jbranchaud/til)
 * [How principled coders outperform the competition](https://www.youtube.com/watch?v=q1qKv5TBaOA)
 * https://martinfowler.com/articles/continuousIntegration.html?ref=techmanagerweekly.com

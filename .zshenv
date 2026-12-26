@@ -38,10 +38,7 @@ export ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE="fg=242"
 export ZSH_AUTOSUGGEST_STRATEGY=match_prev_cmd  # Match on previous history command also
 export ZSH_AUTOSUGGEST_USE_ASYNC=1
 
-# pip
-export PATH=$PATH:$HOME/.local/bin
-# https://pydevtools.com/handbook/how-to/how-to-require-a-virtual-for-installing-packages/
-export PIP_REQUIRE_VIRTUALENV=true
+# python
 export PYTHONIOENCODING='UTF-8'
 
 # Treat these characters as part of a word.

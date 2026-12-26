@@ -343,6 +343,11 @@ zi wait'0b' lucid from'gh-r' for \
   atpull'%atclone' \
   @floatpane/matcha
 
+zi ice wait'0b' lucid nocompile from'gh-r' mv'uv-* uv' sbin'uv/**'
+zi light astral-sh/uv
+
+zi ice wait'0b' lucid nocompile has'uv' atclone"uv tool install 'git+https://github.com/Vimjas/vint.git'" atpull'%atclone'
+zi light Vimjas/vint
 ## completions
 # https://zsh.sourceforge.io/Guide/zshguide06.html
 # https://wiki.zshell.dev/community/gallery/collection/snippets
